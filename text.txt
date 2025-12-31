@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Dashboard | ReWear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ReWear</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Logout</a>
+    </nav>
+</header>
+
+<section class="dashboard">
+    <h1>Welcome to Your Premium Dashboard</h1>
+
+    <div class="dashboard-grid">
+        <div class="card">
+            <h3>Your Style Profile</h3>
+            <p>Skin Tone: Medium</p>
+            <p>Body Type: Average</p>
+            <p>Style Preference: Minimal</p>
+        </div>
+
+        <div class="card">
+            <h3>Recommended Outfit</h3>
+            <p>✔ Neutral shades (Beige, Olive)</p>
+            <p>✔ Oversized shirts</p>
+            <p>✔ Straight-fit trousers</p>
+        </div>
+
+        <div class="card">
+            <h3>Combo Deals</h3>
+            <p>College Starter Pack</p>
+            <p><b>₹1,499</b> (Save ₹400)</p>
+            <button>Buy Combo</button>
+        </div>
+
+        <div class="card">
+            <h3>Your Sustainability Impact 🌱</h3>
+            <p>Clothes Reused: 8</p>
+            <p>Water Saved: 12,000 litres</p>
+            <p>CO₂ Reduced: 6 kg</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Premium Member | ReWear
+</footer>
+
+</body>
+</html>
