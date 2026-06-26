@@ -3,7 +3,11 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import path from 'node:path';
 
+// On GitHub Pages the app is served from /rewear-thrift/; locally from /.
+const base = process.env.DEPLOY_TARGET === 'gh-pages' ? '/rewear-thrift/' : '/';
+
 export default defineConfig({
+  base,
   plugins: [
     react(),
     VitePWA({
